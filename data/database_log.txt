@@ -714,3 +714,6 @@ Fallo en la ejecución: list indices must be integers or slices, not str
 --- EJECUCIÓN 100% AUTÓNOMA: 2026-12-05 21:48:41 ---
 Fallo en la ejecución: list indices must be integers or slices, not str
 
+--- EJECUCIÓN 100% AUTÓNOMA: 2026-12-06 21:41:41 ---
+Fallo en la ejecución: list indices must be integers or slices, not str
+
