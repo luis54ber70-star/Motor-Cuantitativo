@@ -792,3 +792,6 @@ Fallo en la ejecución: 'bookmakers'
 --- EJECUCIÓN 100% AUTÓNOMA: 2026-12-31 20:49:17 ---
 Fallo en la ejecución: 'bookmakers'
 
+--- EJECUCIÓN 100% AUTÓNOMA: 2027-01-01 21:13:08 ---
+Fallo en la ejecución: list indices must be integers or slices, not str
+
